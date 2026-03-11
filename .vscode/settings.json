@@ -1,0 +1,6 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.workspaceSearchPaths": [
+        "C:\\Users\\hp\\AppData\\Local\\Programs\\Python\\Python310\\python.exe"
+    ]
+}
